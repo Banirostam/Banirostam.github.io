@@ -9,8 +9,8 @@ profile:
   image: profile.jpeg
   image_circular: false
   more_info: >
-    <p>University of Niagara Falls </p>
-    <p>Niagara Falls, Ontario, Canada</p>
+  <p>University of Niagara Falls Canada</p>
+  <p>Niagara Falls, Ontario</p>
 selected_papers: false
 social: false
 

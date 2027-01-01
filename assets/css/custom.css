@@ -1,0 +1,28 @@
+
+/* Academic website typography */
+
+body {
+  font-size: 15px !important;
+  line-height: 1.55 !important;
+}
+
+h1 {
+  font-size: 30px !important;
+}
+
+h2 {
+  font-size: 24px !important;
+}
+
+h3 {
+  font-size: 18px !important;
+}
+
+.navbar {
+  font-size: 15px !important;
+}
+
+p, li {
+  font-size: 15px;
+  line-height: 1.55;
+}

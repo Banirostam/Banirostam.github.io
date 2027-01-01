@@ -45,18 +45,6 @@ An ongoing interdisciplinary research and educational project examining foundati
 
 A completed research initiative examining the historical development of ideas about mind and cognition, from classical philosophy to contemporary artificial intelligence.
 
-**Book in Preparation — Springer**
-
-*Imperfect Minds, Imperfect Machines: Artificial Intelligence, Consciousness, and the Limits of Computation.*
-
-A scholarly book examining foundational limitations of computation, artificial intelligence, and theories of mind and consciousness.
-
-**Book Chapter — CRC Press / Taylor & Francis**
-
-*The Machine Learning Workflow: Risk, Losses, Validation, and Data Leakage.*
-
-A contributed chapter prepared for the forthcoming volume *Statistical Machine Learning and Deep Learning: A Case Based Approach.*
-
 ## Editorial and Scholarly Activities
 
 **Guest Editor — AppliedMath (MDPI)**
